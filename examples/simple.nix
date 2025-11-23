@@ -1,0 +1,2 @@
+# Simple integer
+42
