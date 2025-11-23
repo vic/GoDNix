@@ -1,8 +1,6 @@
-# Godnix - Nix to Lambda Calculus Compiler
-
 > **_Go_** D-_Nix_ -- A Nix compiler into Delta Interaction Nets.
 
-Godnix is a compiler that translates Nix expressions to Lambda calculus and evaluates them using the [godnet](https://github.com/vic/godnet) interaction net reduction engine.
+Godnix is a compiler that translates Nix expressions using the [GoD-Net](https://github.com/vic/godnet) interaction net reduction engine.
 
 ## Features
 
